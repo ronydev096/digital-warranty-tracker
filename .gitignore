@@ -1,0 +1,10 @@
+# Environment files
+.env
+backend/.env
+
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+
+# Uploaded user files
+backend/uploads/
